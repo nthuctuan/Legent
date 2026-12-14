@@ -1,0 +1,110 @@
+[
+  {
+    "id": "cerna",
+    "name": "Černá",
+    "hex": "#0D0D0D",
+    "role": "Hlavní barva – logo, nadpisy, text, tlačítka, tmavé plochy",
+    "share": 50,
+    "rgb": [
+      13,
+      13,
+      13
+    ],
+    "cmyk_orientacni": [
+      0,
+      0,
+      0,
+      95
+    ]
+  },
+  {
+    "id": "papir",
+    "name": "Papír",
+    "hex": "#F6F5F1",
+    "role": "Podklad – web, tiskoviny, prezentace",
+    "share": 28,
+    "rgb": [
+      246,
+      245,
+      241
+    ],
+    "cmyk_orientacni": [
+      0,
+      0,
+      2,
+      4
+    ]
+  },
+  {
+    "id": "bila",
+    "name": "Bílá",
+    "hex": "#FFFFFF",
+    "role": "Karty, logo a text na černé",
+    "share": 12,
+    "rgb": [
+      255,
+      255,
+      255
+    ],
+    "cmyk_orientacni": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "kour",
+    "name": "Kouř",
+    "hex": "#5F6672",
+    "role": "Vedlejší text a popisky na světlém (5,3 : 1 na papíru)",
+    "share": 4,
+    "rgb": [
+      95,
+      102,
+      114
+    ],
+    "cmyk_orientacni": [
+      17,
+      11,
+      0,
+      55
+    ]
+  },
+  {
+    "id": "stribro",
+    "name": "Stříbro",
+    "hex": "#BEC2C8",
+    "role": "Proužky E-E-N ve variantě Noc, vedlejší text na černé (10,9 : 1), vlasové linky",
+    "share": 3,
+    "rgb": [
+      190,
+      194,
+      200
+    ],
+    "cmyk_orientacni": [
+      5,
+      3,
+      0,
+      22
+    ]
+  },
+  {
+    "id": "pulnoc",
+    "name": "Půlnoc",
+    "hex": "#2E3C4E",
+    "role": "Proužky E-E-N ve variantě Půlnoční modrá, druhá barva grafů a ploch (11,2 : 1 na bílé)",
+    "share": 3,
+    "rgb": [
+      46,
+      60,
+      78
+    ],
+    "cmyk_orientacni": [
+      41,
+      23,
+      0,
+      69
+    ]
+  }
+]

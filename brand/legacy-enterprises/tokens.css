@@ -1,0 +1,12 @@
+/* LEGENT – Legacy Enterprises: barvy a písmo (identita schválená 13. 12. 2026) */
+:root {
+  --le-cerna: #0D0D0D; /* Černá – Hlavní barva – logo, nadpisy, text, tlačítka, tmavé plochy */
+  --le-papir: #F6F5F1; /* Papír – Podklad – web, tiskoviny, prezentace */
+  --le-bila: #FFFFFF; /* Bílá – Karty, logo a text na černé */
+  --le-kour: #5F6672; /* Kouř – Vedlejší text a popisky na světlém (5,3 : 1 na papíru) */
+  --le-stribro: #BEC2C8; /* Stříbro – Proužky E-E-N ve variantě Noc, vedlejší text na černé (10,9 : 1), vlasové linky */
+  --le-pulnoc: #2E3C4E; /* Půlnoc – Proužky E-E-N ve variantě Půlnoční modrá, druhá barva grafů a ploch (11,2 : 1 na bílé) */
+  --le-font-display: "Manrope", "Inter", Arial, sans-serif; /* nadpisy 700–800 */
+  --le-font-text: "Inter", Arial, sans-serif; /* text 400–600 */
+  --le-radius: 6px; /* mírně oblé rohy jako proužky E */
+}

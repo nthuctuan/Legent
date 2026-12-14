@@ -1,0 +1,51 @@
+# Nasazení webu na GitHub Pages (doména legent.cz).
+# Jednorázově na GitHubu: Settings → Pages → Source: „GitHub Actions“ a Custom domain: legent.cz
+# (u Actions se doména bere z nastavení, soubor CNAME v repozitáři je jen pro jistotu / jiný hosting).
+# Veřejně se publikují jen soubory webu – interní dokumenty, značka, agenti a nástroje ne.
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main, claude/legacy-enterprises-website-nqfhe6]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  # false = vyhledávače stránky na legent.cz zatím neindexují (robots.txt: Disallow: /).
+  # Přepnout na true, až majitel rozhodne, který web na legent.cz poběží (OPEN-QUESTIONS.md na Google Drive, č. 3).
+  INDEX: 'false'
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Připravit veřejné soubory (bez interních dokumentů, nástrojů a testů)
+        run: |
+          mkdir _site
+          rsync -a \
+            --exclude '.git*' --exclude '.claude' --exclude 'node_modules' --exclude 'tools' --exclude 'tests' \
+            --exclude 'test-results' --exclude 'docs' --exclude 'legent-agents' --exclude 'brand' --exclude 'partials' \
+            --exclude 'package*.json' --exclude '.htmlvalidate*' --exclude 'site.config.json' --exclude '*.md' \
+            --exclude '_site' ./ _site/
+      - name: Dočasně bez indexace
+        if: env.INDEX != 'true'
+        run: |
+          printf 'User-agent: *\nDisallow: /\n' | tee _site/robots.txt _site/legent/robots.txt
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

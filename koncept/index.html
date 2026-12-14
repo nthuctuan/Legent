@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legacy Enterprises – Připraveni na budoucnost?</title>
+<meta name="description" content="Provázíme podnikatele rozjezdem, rozvojem i nástupnictvím firmy – ať firmu předáte v rodině, vlastním lidem, nebo ji prodáte. Včas, v klidu a s jasným plánem.">
+<!-- Koncept nového webu: zatím mimo vyhledávače, dokud ho majitel neschválí -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://legacyenterprises.cz/koncept/">
+<meta property="og:title" content="Legacy Enterprises – Připraveni na budoucnost?">
+<meta property="og:description" content="Rozjezd · Rozvoj · Nástupnictví. Příprava, předání a prodej firem.">
+<meta property="og:url" content="https://legacyenterprises.cz/koncept/">
+<meta property="og:image" content="https://legacyenterprises.cz/assets/img/og-default.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F6F5F1">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/manrope-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="koncept.css">
+<script src="koncept.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#obsah">Přeskočit na obsah</a>
+
+<!-- ============================================================
+     HLAVIČKA – logo, případová studie, hlavní výzva
+     ============================================================ -->
+<header class="top">
+  <a class="top__logo" href="#uvod" aria-label="Legacy Enterprises – na začátek">
+    <img class="top__full" src="img/legent-grafit.svg" alt="Legent – Legacy Enterprises" width="144" height="24">
+    <img class="top__mark" src="img/favicon.svg" alt="Legent – Legacy Enterprises" width="32" height="32">
+  </a>
+  <a class="btn btn--small btn--ghost" href="pripadova-studie.html">Případová studie</a>
+  <a class="btn btn--small" href="#kontakt">Připraveni na změnu</a>
+</header>
+
+<!-- ============================================================
+     ŠIPKA – jeden „had“, který provází celou stránkou.
+     Kreslí ji koncept.js do této vrstvy. Dráhu skládá z prázdných
+     „kotev“ [data-a] v obsahu (viz komentáře u jednotlivých kapitol),
+     takže se přizpůsobí každé šířce okna a nikdy nevjede do textu.
+     ============================================================ -->
+<div class="arrow" aria-hidden="true">
+  <svg class="arrow__svg" focusable="false">
+    <defs><filter id="arrow-soft" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.4"/></filter></defs>
+    <path class="arrow__ghost" d="" filter="url(#arrow-soft)"/>
+    <path class="arrow__ring" d=""/>
+    <path class="arrow__marks" d=""/>
+    <path class="arrow__e" d=""/>
+    <path class="arrow__n" d=""/>
+    <path class="arrow__body" d=""/>
+  </svg>
+</div>
+
+<main id="obsah">
+
+  <!-- 0 · ÚVOD – kotva „hero“: svislý proužek, na jehož konci se při scrollu objeví hrot ↓ -->
+  <section class="hero" id="uvod">
+    <div class="spot spot--hero" data-a="hero"></div>
+    <div class="hero__copy copy">
+      <p class="eyebrow">Legacy Enterprises · Rozjezd · Rozvoj · Nástupnictví</p>
+      <h1>Připraveni na&nbsp;<span class="hl">budoucnost</span>?</h1>
+      <p class="lead">Provázíme podnikatele celou cestou firmy – od&nbsp;<strong>rozjezdu</strong> přes <strong>rozvoj</strong> až po <strong>nástupnictví</strong>. Ať firmu jednou předáte v&nbsp;rodině, vlastním lidem, nebo ji <strong>dobře prodáte</strong>.</p>
+      <div class="actions actions--center">
+        <a class="btn" href="#kontakt">Připraveni na změnu</a>
+        <a class="link" href="#rozjezd">Jak to funguje</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1 · ROZJEZD – šipka sjede vedle textu, zahne k časové ose a projede naši osu („axis“).
+       Na počítači je kapitola během průjezdu připnutá (rám .pin__frame), délku připnutí počítá koncept.js. -->
+  <section class="ch ch--start pin" id="rozjezd" data-pin>
+    <div class="pin__frame">
+      <div class="row">
+        <div class="copy reveal">
+          <p class="eyebrow">01 · Rozjezd podnikání</p>
+          <h2>Rozjeďte firmu <span class="hl">rychleji</span>.</h2>
+          <p class="lead">Na začátku podnikání je potřeba zvládnout pět velkých kroků. Sami na ně přicházíte postupně, často metodou pokus–omyl. S&nbsp;námi je projdete v&nbsp;pořadí, které dává smysl – a&nbsp;k&nbsp;výsledkům se dostanete dřív.</p>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="tl" data-tl>
+          <p class="tl__label tl__label--ours">S&nbsp;Legacy Enterprises</p>
+          <div class="tl__axis tl__axis--ours">
+            <span class="tl__track" data-a="axis"></span>
+            <span class="tl__fill tl__fill--ours"></span>
+            <ol class="tl__ms" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol>
+            <p class="tl__done">V&nbsp;cíli</p>
+          </div>
+          <ol class="tl__names">
+            <li><b>Založení firmy</b><span>právní forma, účty</span></li>
+            <li><b>Systémy</b><span>IT, web, účetnictví</span></li>
+            <li><b>Procesy</b><span>objednávky, fakturace</span></li>
+            <li><b>První zákazníci</b><span>nabídka, cena, prodej</span></li>
+            <li><b>První výsledky</b><span>tržby, marže, CF</span></li>
+          </ol>
+          <div class="tl__axis tl__axis--them">
+            <span class="tl__track"></span>
+            <span class="tl__fill"></span>
+            <ol class="tl__ms tl__ms--them" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol>
+          </div>
+          <div class="tl__foot">
+            <div class="tl__them">
+              <p class="tl__label tl__label--them">Sami, bez naší pomoci</p>
+              <p class="tl__note">Názorné srovnání: Obě cesty mají stejné milníky. Skutečná úspora času závisí na oboru, velikosti firmy a&nbsp;dalších faktorech.</p>
+            </div>
+            <p class="tl__saved">S&nbsp;námi můžete ušetřit až 50&nbsp;% svého času už hned na začátku</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TŘI VRSTVY – šipka zahne dovnitř a rozdělí se na tři ztlumené proudy, které projedou
+       celou šířkou v pozadí (i za rámečkem Venture Studia). Odrážky („stripe“) začernají, jak jimi
+       proudy projedou (jako E v logu); za nimi se proudy spojí zpět do jedné šipky a ta zahne dolů. -->
+  <section class="ch ch--layers" id="vrstvy">
+    <div class="row layers">
+      <div class="layers__main">
+        <h2 class="layers__title reveal">Aby firma mohla růst, musí ji nést tři vrstvy.</h2>
+        <p class="layers__lead reveal">Firma, která stojí jen na majiteli, roste jen tak rychle, jak stíhá majitel. Aby mohla růst dál – a&nbsp;jednou fungovat i&nbsp;bez vás –, potřebuje od začátku pevný základ:</p>
+        <ul class="layers__list">
+          <li><span class="layers__bar" data-a="stripe"></span><p class="reveal"><b>Lidé</b><span>tým, který umí firmu vést</span></p></li>
+          <li><span class="layers__bar" data-a="stripe"></span><p class="reveal"><b>Procesy</b><span>postupy sepsané, ne jen v&nbsp;hlavě</span></p></li>
+          <li><span class="layers__bar" data-a="stripe"></span><p class="reveal"><b>Čísla</b><span>výsledky, kterým rozumí i&nbsp;cizí člověk</span></p></li>
+        </ul>
+      </div>
+      <aside class="layers__vs reveal" aria-label="Venture Studio">
+        <p class="eyebrow">Venture Studio · pro start-upy</p>
+        <h3>Rozjíždíte novou firmu?</h3>
+        <p>Ve Venture Studiu pomáháme start-upům a&nbsp;novým firmám projít prvních pět kroků – od založení přes systémy a&nbsp;procesy až k&nbsp;prvním zákazníkům a&nbsp;výsledkům. Aby firma od začátku stála na lidech, procesech a&nbsp;číslech.</p>
+        <a class="btn" href="venture-studio.html">Venture Studio pro start-upy</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 2 + 3 · ROZVOJ → GENERACE – připnutá scéna: šipka se stočí do G („gen“),
+       proužky odrážek se spojí do E, objeví se N a vedle slova GEN nový text;
+       nakonec E a N zajedou do G a šipka opíše ležatou osmičku (∞) -->
+  <section class="scene pin" id="rozvoj" data-pin data-scene>
+    <div class="scene__frame pin__frame">
+      <div class="scene__dark" aria-hidden="true"></div>
+      <div class="scene__gen" data-a="gen"></div>
+      <div class="scene__text scene__text--a copy">
+        <p class="eyebrow">02 · Rozvoj podnikání</p>
+        <h2>Hodnota firmy se tvoří <span class="hl">roky</span> před předáním.</h2>
+        <p class="lead">Nástupce ani kupec nekupuje minulost, ale to, co firma zvládne bez vás. Proto s&nbsp;vámi firmu posílíme tam, kde na tom záleží nejvíc – i&nbsp;s&nbsp;pomocí automatizace od naší divize <a class="link" href="../legent/index.html">Legent&nbsp;AI</a>:</p>
+        <ul class="keys">
+          <li><span class="keys__bar" data-a="key"></span><b>Nezávislost na majiteli</b> – rozhodnutí a&nbsp;vztahy nestojí jen na vás.</li>
+          <li><span class="keys__bar" data-a="key"></span><b>Čitelná čísla</b> – výsledky, které obstojí při každé prověrce.</li>
+          <li><span class="keys__bar" data-a="key"></span><b>Tým a&nbsp;procesy</b> – lidé, kteří firmu povedou i&nbsp;bez vás.</li>
+        </ul>
+        <div class="actions">
+          <a class="btn" href="#kontakt">Domluvit rozhovor</a>
+        </div>
+      </div>
+      <div class="scene__text scene__text--b copy" id="generace">
+        <p class="eyebrow">03 · Obměna generací</p>
+        <h2>Generace, která firmy rozjela, je teď <span class="hl hl--dark">předává</span>.</h2>
+        <p>Firmy založené v&nbsp;devadesátých letech vedou majitelé, kteří řeší, co dál. Nástupce se ale nenajde sám a&nbsp;příprava trvá déle, než většina čeká.</p>
+        <dl class="stats">
+          <div><dt><span class="count" data-to="40">40</span>&nbsp;tis.</dt><dd>rodinných firem v&nbsp;ČR má majitele staršího 55&nbsp;let<small>odhad AMSP ČR</small></dd></div>
+          <div><dt><span class="count" data-to="58">58</span>&nbsp;%</dt><dd>rodinných firem nemá vybraného nástupce<small>průzkum Helas &amp; Talers, 2026</small></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · NÁSTUPNICTVÍ – na hraně tmavé scény se šipka naráz otočí na ↑ (T z loga)
+       a v pruhu vlevo jede se scrollem (stojí ve stejné výšce okna) -->
+  <section class="ch" id="nastupnictvi">
+    <div class="row">
+      <div class="lane"></div>
+      <div class="copy reveal">
+        <p class="eyebrow">04 · Nástupnictví firmy</p>
+        <h2>Předat, nebo prodat? <span class="hl">Obojí</span> je nástupnictví.</h2>
+        <p class="lead">Neexistuje jedna správná cesta. Pomůžeme vám vybrat tu, která sedí vám, vaší rodině i&nbsp;firmě – a&nbsp;projít ji bez zbytečných ztrát.</p>
+        <div class="paths">
+          <article><h3>V rodině</h3><p>Předání dětem nebo příbuzným s&nbsp;jasnými rolemi, časovým plánem a&nbsp;férovým nastavením vůči ostatním.</p></article>
+          <article><h3>Vlastním lidem</h3><p>Odkup firmy managementem nebo klíčovými zaměstnanci, kteří ji znají nejlépe.</p></article>
+          <article><h3>Novému majiteli</h3><p>Prodej strategickému kupci, investorovi nebo podnikateli, který hledá zavedenou firmu.</p></article>
+        </div>
+        <div class="actions">
+          <a class="btn" href="#kontakt">Domluvit rozhovor</a>
+          <a class="link" href="pripadova-studie.html">Případová studie</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · OTÁZKY – jen tady se šipka otočí kolem svého konce a nakreslí kolem sebe kruh -->
+  <section class="ch" id="otazky">
+    <div class="row">
+      <div class="lane"></div>
+      <div class="copy reveal">
+        <p class="eyebrow">Otázky a odpovědi</p>
+        <h2>Co majitelé řeší, než se ozvou.</h2>
+        <div class="faq">
+          <details>
+            <summary>Kdy je správný čas začít řešit nástupnictví?</summary>
+            <p>Ideálně několik let předtím, než chcete firmu předat nebo prodat. Příprava – srozumitelná čísla, sepsané postupy, tým, který firmu povede – zabere víc času, než většina majitelů čeká. Čím dřív začnete, tím víc možností zůstane otevřených.</p>
+          </details>
+          <details>
+            <summary>Musím se hned rozhodnout, jestli firmu předám, nebo prodám?</summary>
+            <p>Ne. První krok je pro obě cesty stejný: připravit firmu tak, aby fungovala i&nbsp;bez vás. O&nbsp;tom, komu ji předáte, můžete rozhodnout později – s&nbsp;lepšími podklady a&nbsp;v&nbsp;klidu.</p>
+          </details>
+          <details>
+            <summary>Jak spolupráce probíhá?</summary>
+            <ol class="faq__steps">
+              <li><b>Úvodní rozhovor</b> – důvěrně probereme vaši situaci a&nbsp;plány.</li>
+              <li><b>Diagnostika</b> – zmapujeme, co ovlivňuje hodnotu firmy a&nbsp;co brání předání.</li>
+              <li><b>Plán přípravy</b> – priority, odpovědnosti a&nbsp;časový plán.</li>
+              <li><b>Příprava firmy</b> – postupně zlepšujeme to, na co se nástupce nebo kupec bude dívat.</li>
+              <li><b>Předání nebo prodej</b> – provedeme vás jednáním až do podpisu a&nbsp;přechodu na nového majitele.</li>
+            </ol>
+          </details>
+          <details>
+            <summary>Pomáháte i&nbsp;s&nbsp;rozjezdem nové firmy?</summary>
+            <p>Ano, v&nbsp;rámci Venture Studia pomáháme start-upům a&nbsp;novým firmám projít prvními kroky – od založení přes systémy a&nbsp;procesy až k&nbsp;prvním zákazníkům a&nbsp;výsledkům.</p>
+          </details>
+          <details>
+            <summary>Dozví se o tom moji zaměstnanci nebo konkurence?</summary>
+            <p>Jen pokud to sami budete chtít. O&nbsp;vašich plánech ví jen ten, komu to dovolíte, a&nbsp;podrobnosti o&nbsp;firmě sdílíme až po podpisu dohody o&nbsp;mlčenlivosti.</p>
+          </details>
+          <details>
+            <summary>S&nbsp;jak velkými firmami pracujete?</summary>
+            <p>Se zavedenými malými a&nbsp;středními firmami, typicky s&nbsp;hodnotou transakce do 50&nbsp;mil.&nbsp;Kč. Pokud si nejste jistí, zda do toho vaše firma spadá, zeptejte se – úvodní rozhovor je zdarma.</p>
+          </details>
+          <details>
+            <summary>Kolik spolupráce stojí?</summary>
+            <p>Záleží na rozsahu – jiná je příprava na prodej, jiná dlouhodobé předání v&nbsp;rodině. Konkrétní nabídku vám připravíme po úvodním rozhovoru, který je zdarma a&nbsp;nezávazný.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · KONTAKT – šipka a kruh tvoří hodiny („clock“), ručička tiká -->
+  <section class="ch ch--dark ch--end" id="kontakt">
+    <div class="row">
+      <div class="lane"><div class="spot spot--clock" data-a="clock"></div></div>
+      <div class="copy reveal">
+        <p class="eyebrow">Začněme rozhovorem</p>
+        <h2>Čas na změnu <span class="hl hl--dark">běží</span>.</h2>
+        <p class="lead">Čím dřív začnete, tím víc možností máte. Napište nám pár vět o&nbsp;své firmě a&nbsp;o&nbsp;tom, co zvažujete – ozveme se a&nbsp;domluvíme úvodní rozhovor osobně v&nbsp;Praze, u&nbsp;vás ve firmě nebo online.</p>
+        <div class="actions">
+          <a class="btn btn--light" href="mailto:contact@legacyenterprises.cz?subject=%C3%9Avodn%C3%AD%20rozhovor">Domluvit rozhovor</a>
+          <a class="link link--light" href="mailto:contact@legacyenterprises.cz">contact@legacyenterprises.cz</a>
+        </div>
+        <p class="note">Úvodní rozhovor je zdarma, nezávazný a&nbsp;vše, co nám řeknete, zůstává mezi námi.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <img src="img/legent-noc.svg" alt="Legent – Legacy Enterprises" width="144" height="24">
+  <p>Legacy Enterprises s.r.o. · Praha · IČO 30341884</p>
+  <nav aria-label="Odkazy v patičce">
+    <a href="pripadova-studie.html">Případová studie</a>
+    <a href="venture-studio.html">Venture Studio</a>
+    <a href="../legent/index.html">Legent AI</a>
+    <a href="../eticky-kodex.html">Etický kodex</a>
+    <a href="../ochrana-osobnich-udaju.html">Ochrana osobních údajů</a>
+  </nav>
+</footer>
+</body>
+</html>
