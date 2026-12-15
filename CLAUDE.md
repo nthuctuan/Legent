@@ -77,6 +77,7 @@ Bývalý spoluzakladatel (dřívější CTO) v projektu není a nesmí se nikde 
   minimalistickým odkazem „Původní web“ v patičce nového webu. Nové stránky, služby a texty dělat **v nové identitě**; starý web
   nerozšiřovat a neodkazovat z něj jako z hlavního. Pojistky: `tools/pages.mjs` (nasazení selže, když kořen není nová identita)
   a `tests/pages.mjs` v `npm test`. (Chyba 14.–15. 12.: Pages publikovaly kořen repozitáře = starou identitu.)
+  Zdroj Pages = **GitHub Actions** (přepnuto 15. 12.); nikdy nevracet na „Deploy from a branch“ (publikoval by starý kořen).
   Žádná e-mailová schránka zatím neexistuje; weby uvádějí contact@legacyenterprises.cz (otázka 2).
 
 ## Konvence
