@@ -9,6 +9,11 @@ nesrovnalosti k odstranění**), `ROADMAP.md` (plán a deník prací). Číst a 
 (`search_files` s `parentId`, `read_file_content`, `update_file`); konektor smí měnit jen soubory, které sám vytvořil.
 Na GitHub (veřejný repozitář) patří jen weby, kód, značka a technické dokumenty – žádné interní ani obchodní údaje.
 **Priorita (majitel 14. 12.):** odstranit zbylé nesrovnalosti – seznam nahoře v `OPEN-QUESTIONS.md` na Drive.
+**Případová studie (15. 12.):** `koncept/pripadova-studie.html` = výzkum Legacy Enterprises podle PPS (formát předmětu 1–7,
+prezentační režim klávesou P / `?prezentace`). Cílovka: nejdřív výuka a akademičtí i profesní partneři, ale **i potenciální klienti
+a zájemci o podnikání**. **ToDo:** předělat spíš pro klienty (hlavní rámec = výzkum Legacy, akademický kontext střídmě v metodice
+a patičce); proslov (`PROSLOV-PPS.md` na Drive) má příště i přesvědčovat a prodávat. Nesrovnalosti PPS × weby/dokumenty
+a chyby v PPS: `TODO-PPS-2026-12-15.md` na Drive (stránka drží znění PPS, ostatní weby se zatím neměnily).
 Bývalý spoluzakladatel (dřívější CTO) v projektu není a nesmí se nikde uvádět (jméno je v `OPEN-QUESTIONS.md` na Drive); IČO Legacy Enterprises je **30341884**.
 
 - `/` – **Legacy Enterprises** (pre-exit příprava a prodej MSP; CZ, `en/`, `vi/`)

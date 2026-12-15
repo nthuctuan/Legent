@@ -3,19 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Případová studie – Legacy Enterprises</title>
-<meta name="description" content="Případová studie Legacy Enterprises: jak jsme provedli zavedenou firmu přípravou na nástupnictví – od výchozí situace po výsledek. Připravujeme.">
-<!-- Koncept: stránka se doplní v další fázi; zatím mimo vyhledávače -->
+<title>Případová studie: nástupnictví v MSP – Legacy Enterprises</title>
+<meta name="description" content="Výzkum Legacy Enterprises: 74 respondentů ve třech jazycích o předání a prodeji firem v MSP – připravenost majitelů, překážky, potřeby a doporučená první služba.">
+<!-- Koncept: zatím mimo vyhledávače. Obsah podle praktické případové studie (PPS), AR 2026/2027. -->
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://legacyenterprises.cz/koncept/pripadova-studie.html">
-<meta property="og:title" content="Případová studie – Legacy Enterprises">
-<meta property="og:description" content="Případová studie Legacy Enterprises: jak jsme provedli zavedenou firmu přípravou na nástupnictví – od výchozí situace po výsledek. Připravujeme.">
+<meta property="og:title" content="Případová studie: nástupnictví v MSP – Legacy Enterprises">
+<meta property="og:description" content="Výzkum Legacy Enterprises: 74 respondentů ve třech jazycích o předání a prodeji firem v MSP – připravenost majitelů, překážky, potřeby a doporučená první služba.">
 <meta property="og:url" content="https://legacyenterprises.cz/koncept/pripadova-studie.html">
 <meta property="og:image" content="https://legacyenterprises.cz/assets/img/og-default.png">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta name="theme-color" content="#F6F5F1">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="koncept.css">
+<link rel="stylesheet" href="studie.css">
 </head>
 <body>
 <a class="skip" href="#obsah">Přeskočit na obsah</a>
@@ -24,29 +25,548 @@
     <img class="top__full" src="img/legent-grafit.svg" alt="Legent – Legacy Enterprises" width="144" height="24">
     <img class="top__mark" src="img/favicon.svg" alt="Legent – Legacy Enterprises" width="32" height="32">
   </a>
+  <a class="btn btn--small btn--ghost top__pres" href="?prezentace" data-pres title="Klávesa P">Režim prezentace</a>
   <a class="btn btn--small" href="index.html#kontakt">Připraveni na změnu</a>
 </header>
+
 <main id="obsah">
-  <section class="hero">
-    <div class="hero__copy">
-      <p class="eyebrow">Případová studie</p>
-      <h1>Připravujeme.</h1>
-      <p class="lead">Na této stránce brzy najdete příběh firmy, kterou jsme provedli přípravou na nástupnictví – od výchozí situace až po výsledek.</p>
-      <div class="actions actions--center">
-        <a class="btn" href="index.html#kontakt">Domluvit rozhovor</a>
-        <a class="link" href="index.html">Zpět na úvod</a>
+
+<!-- ===================== 1 Název ===================== -->
+<section class="slide title" id="nazev" aria-labelledby="h-nazev">
+  <div class="slide__in">
+    <p class="title__uni">Panevropská univerzita, a. s.<span>Fakulta podnikání a práva · Podnikání a management · Praktická případová studie</span></p>
+    <p class="eyebrow">Výzkum Legacy Enterprises · 11–12/2026</p>
+    <h1 id="h-nazev">Nástupnictví a prodej firem v&nbsp;MSP: případ <span class="hl">Legacy Enterprises</span></h1>
+    <p class="lead">Jak jsou majitelé malých a středních firem připraveni předat nebo prodat své podnikání, co jim v tom brání a jakou první službu jim má nově založená firma nabídnout. Odpovědi hledáme v <strong>datech od 74 respondentů</strong> ve třech jazycích.</p>
+    <dl class="meta">
+      <div><dt>Vypracoval</dt><dd>Nguyen Thuc Tuan</dd></div>
+      <div><dt>Vyučující</dt><dd>Ing. Jakub Hlaváček</dd></div>
+      <div><dt>Akademický rok</dt><dd>2026/2027</dd></div>
+      <div><dt>Typ studie</dt><dd>jednopřípadová, explorativní</dd></div>
+    </dl>
+    <nav aria-label="Kapitoly studie">
+      <ol class="toc">
+        <li><a href="#kontext"><b>02</b>Kontext</a></li>
+        <li><a href="#problem"><b>03</b>Problém a dilema</a></li>
+        <li><a href="#data"><b>04</b>Data a analýza</a></li>
+        <li><a href="#reseni"><b>05</b>Možná řešení</a></li>
+        <li><a href="#doporuceni"><b>06</b>Rozhodnutí</a></li>
+        <li><a href="#reflexe"><b>07</b>Reflexe</a></li>
+        <li><a href="#zdroje"><b>·</b>Zdroje</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<!-- ===================== Shrnutí ===================== -->
+<section class="slide slide--white" id="shrnuti" aria-labelledby="h-shrnuti">
+  <div class="slide__in">
+    <p class="eyebrow">Manažerské shrnutí</p>
+    <h2 id="h-shrnuti">Problém mají. Plán ne.</h2>
+    <dl class="kpis">
+      <div><dt>74</dt><dd>respondentů ve třech jazykových verzích (CZ, EN, VN)</dd></div>
+      <div><dt>55</dt><dd>z nich jsou majitelé firem</dd></div>
+      <div><dt>80 %</dt><dd>majitelů je starších 50 let</dd></div>
+      <div class="is-key"><dt>62 %</dt><dd>majitelů nemá nástupce ani kupce, nebo neví</dd></div>
+    </dl>
+    <div class="grid grid--3">
+      <article class="card">
+        <h3>Problém</h3>
+        <p>Generační obměna majitelů MSP běží, ale většina z nich nemá připravený plán předání. Nová firma Legacy Enterprises neví, jakou službu nabídnout jako první.</p>
+      </article>
+      <article class="card">
+        <h3>Zjištění</h3>
+        <p>Největší překážkou je najít nástupce a závislost firmy na majiteli. Nejvíc by pomohla příprava firmy a hledání zájemce. Vietnamští majitelé mají menší firmy a zmiňují jazyk a důvěru.</p>
+      </article>
+      <article class="card card--key">
+        <h3>Doporučení</h3>
+        <p>Začít službou <strong>„Připraveno k&nbsp;předání“</strong> (diagnostika, plán předání, příprava na exit) v češtině i vietnamštině přes účetní a komunitní spolky. Zprostředkování až jako navazující krok. Pilot v roce 2027.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 2 Kontext a situace ===================== -->
+<section class="slide" id="kontext" aria-labelledby="h-kontext">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">02</span>Kontext a situace</p>
+    <h2 id="h-kontext">První generace porevolučních podnikatelů odchází do důchodu</h2>
+    <p class="lead">Předání nebo prodej firmy je pro podnikatele jedinečný životní krok. V Česku se týká generace, která firmy zakládala po roce 1989, a stejně tak <strong>první generace vietnamských podnikatelů</strong> (OECD, 2019, s. 99).</p>
+    <dl class="kpis">
+      <div><dt>42 000+</dt><dd>obchodních společností v ČR patří majitelům narozeným v letech 1965–1969<small>Kurzy.cz, 2026</small></dd></div>
+      <div><dt>⅓</dt><dd>z přibližně 450 000 převodů firem ročně v EU hrozí, že selže<small>EHSV, 2022</small></dd></div>
+      <div><dt>≈ 30 %</dt><dd>rodinných firem přežije přechod z 1. na 2. generaci<small>Mikoláš et al., 2019, s. 38</small></dd></div>
+      <div><dt>31 316</dt><dd>vietnamských živnostníků, z toho 16 515 v obchodě<small>Dun &amp; Bradstreet, 2026</small></dd></div>
+    </dl>
+    <div class="grid grid--2">
+      <article class="card">
+        <h3>Jak se na předání připravují</h3>
+        <ul>
+          <li>Písemný plán předání má jen <strong>5 %</strong> rodinných firem; pomoc hledá 64 % u známých a 32 % u právních či poradenských firem (AMSP ČR, 2018; 331 firem).</li>
+          <li>Formální plán má 36 %, neformálně o něm mluví 43 %; o předání do 1–4 let uvažuje asi 35 %. Externího poradce využívají jen <strong>2 %</strong> (EY, 2026).</li>
+          <li>Majitelé se obracejí hlavně na svou účetní – ta je pro poradce současně konkurencí i kanálem (Battisti &amp; Williamson, 2015).</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Vietnamská komunita</h3>
+        <ul>
+          <li>69 685 občanů Vietnamu k 31. 12. 2025 – třetí nejpočetnější skupina cizinců (MV ČR, 2026).</li>
+          <li>Podniká nejméně třetina lidí vietnamského původu (MF ČR, 2026).</li>
+          <li>Druhá generace nemusí podnikání rodičů převzít; roli hrají spolky, vzory a důvěra (Knor &amp; Freidingerová, 2025; Nguyen-Quoc et al., 2023).</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="slide slide--white" id="pripad" aria-labelledby="h-pripad">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">02</span>Případ a prostředí</p>
+    <h2 id="h-pripad">Nová firma bez zákazníků a bez ověřených cen</h2>
+    <p class="lead">Legacy Enterprises s.r.o. vznikla <strong>4. 12. 2026</strong> souběžně se studií. Je podnikatelským záměrem autora a navazuje na jeho bakalářskou práci (podnikatelský plán). Má propojovat majitele MSP, kteří chtějí firmu předat nebo prodat, s nástupci, kupci a investory – jako zprostředkovatelská platforma a poradenská služba.</p>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <caption>Aktéři případu</caption>
+        <thead><tr><th scope="col">Aktér</th><th scope="col">Role v případu</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Majitelé MSP</th><td>chtějí firmu předat, prodat nebo ukončit; hlavní cílová skupina</td></tr>
+          <tr><th scope="row">Nástupci</th><td>děti nebo management, kteří mají firmu převzít</td></tr>
+          <tr><th scope="row">Kupci a investoři</th><td>druhá strana trhu: koupě celé firmy nebo podílu</td></tr>
+          <tr><th scope="row">Začínající podnikatelé</th><td>mohou místo založení firmy koupit zavedenou (Hoffmann et al., 2024)</td></tr>
+          <tr><th scope="row">Podnik</th><td>Legacy Enterprises: zakladatel Nguyen Thuc Tuan a externí specialisté</td></tr>
+          <tr><th scope="row">Okolí</th><td>účetní a advokátní kanceláře, inzertní portály, zprostředkovatelé, spolky – konkurence i kanály</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Prostředí: Česká republika, současnost a nejbližší roky (ČSÚ, 2018). Začátek v Brně, ostatní regiony online. Předpoklad: služby k předání firmy ve vietnamštině na trhu chybí (smíšené ukotvení podle Kloosterman &amp; Rath, 2001).</p>
+  </div>
+</section>
+
+<!-- ===================== 3 Problém a dilema ===================== -->
+<section class="slide slide--dark" id="problem" aria-labelledby="h-problem">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">03</span>Problém a dilema</p>
+    <h2 id="h-problem">Jakou službu nabídnout jako první, komu a jakým kanálem?</h2>
+    <p class="lead">Problémem je <strong>nejistota o poptávce</strong>. Nevíme, kolik majitelů nástupnictví skutečně řeší, jaké překážky vnímají, jakou pomoc by přijali a zda se potřeby vietnamských majitelů liší. Rozhodnutí přitom určí náklady, potřebná oprávnění i obsah webu a marketingu.</p>
+    <div class="grid grid--3">
+      <article class="card"><span class="tag">Obsah služby</span><p>Zprostředkování prodeje, příprava firmy na předání, nebo online tržiště?</p></article>
+      <article class="card"><span class="tag">Cílová skupina</span><p>Všichni majitelé MSP najednou, nebo nejdřív vietnamská komunita?</p></article>
+      <article class="card"><span class="tag">Forma odměny</span><p>Pevná cena, odměna z úspěchu, nebo jejich kombinace?</p></article>
+    </div>
+    <ol class="vo">
+      <li><b>VO1</b><p>Jak jsou majitelé MSP připraveni na předání nebo prodej firmy (nástupce, zvažovaná cesta, časový horizont)?</p></li>
+      <li><b>VO2</b><p>Jaké překážky majitelé vnímají a jaká pomoc by jim pomohla je překonat?</p></li>
+      <li><b>VO3</b><p>Liší se v tom majitelé, kteří vyplnili vietnamskou verzi dotazníku, od ostatních?</p></li>
+      <li><b>VO4</b><p>Co potřebují nástupci a investoři jako druhá strana trhu?</p></li>
+      <li><b>VO5</b><p>Jakou službu má Legacy Enterprises nabídnout jako první a jakým kanálem?</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== 4 Data a podklady ===================== -->
+<section class="slide" id="data" aria-labelledby="h-data">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">04</span>Data a podklady · metodika</p>
+    <h2 id="h-data">Smíšený postup: statistiky, literatura a vlastní dotazník</h2>
+    <div class="grid grid--2">
+      <div>
+        <p>Jednopřípadová studie, podle funkce <strong>explorativní</strong> (málo popsaný jev – poptávka po službách při předání MSP včetně vietnamské komunity) a <strong>instrumentální</strong> (případ slouží k poznání nástupnictví v MSP) (Hlaváček, n.d.; Mareš, 2015).</p>
+        <p>Subjekt byl vybrán záměrně podle tří kritérií: vazba na téma bakalářské práce, skutečný záměr s rozhodnutím, které je třeba učinit, a přístup autora k cílové skupině, zejména k vietnamské komunitě. Cílem není reprezentativnost, ale porozumění případu (Yin, 2018).</p>
+        <p>Postup v pěti fázích: vymezení zadání → sekundární výzkum → primární výzkum (dotazník) → analýza → řešení (Hendl, 2016; Hendl &amp; Remr, 2017).</p>
+      </div>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <caption>Podklady studie</caption>
+          <thead><tr><th scope="col">Zdroj</th><th scope="col">Příklady</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Oficiální statistiky</th><td>ČSÚ, MV ČR, MF ČR, Dun &amp; Bradstreet, Kurzy.cz</td></tr>
+            <tr><th scope="row">Průzkumy</th><td>AMSP ČR / IPSOS (2018), EY Entrepreneurship Barometer (2026)</td></tr>
+            <tr><th scope="row">Odborná literatura</th><td>OECD, EHSV, Battisti &amp; Williamson, Hoffmann et al., Nguyen-Quoc et al.</td></tr>
+            <tr><th scope="row">Primární data</th><td>vlastní dotazník, 74 odpovědí</td></tr>
+            <tr><th scope="row">Interní podklady</th><td>koncept podniku z bakalářské práce autora</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
+<section class="slide slide--white" id="sber" aria-labelledby="h-sber">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">04</span>Sběr dat</p>
+    <h2 id="h-sber">Jeden dotazník, tři jazyky, větvení podle role</h2>
+    <div class="grid grid--2">
+      <div>
+        <ul class="pm pm--plus">
+          <li>Google Forms v češtině, angličtině a vietnamštině, 25 položek, anonymní, 5–7 minut.</li>
+          <li>Úvod S1–S7 pro všechny, pak větev podle role: A majitelé, B investoři a nástupci, C začínající podnikatelé, J ostatní (po 5 otázkách); u překážek a pomoci nejvýše 2 odpovědi; na konci K1 komunita a K3 vzkaz.</li>
+          <li>Sběr 19. 11.–9. 12. 2026 (21 dní) online a osobně ve vietnamské komunitě.</li>
+          <li>55 ze 73 respondentů se hlásí k vietnamské komunitě, 16 k české, 1 k německé.</li>
+        </ul>
+      </div>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <caption>Vzorek podle role a jazykové verze</caption>
+          <thead><tr><th scope="col">Role</th><th scope="col" class="n">VN</th><th scope="col" class="n">CZ</th><th scope="col" class="n">EN</th><th scope="col" class="n">Celkem</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Majitelé firem</th><td class="n">40</td><td class="n">13</td><td class="n">2</td><td class="n hi">55</td></tr>
+            <tr><th scope="row">Nástupci</th><td class="n">6</td><td class="n">3</td><td class="n">4</td><td class="n">13</td></tr>
+            <tr><th scope="row">Investoři</th><td class="n">1</td><td class="n">2</td><td class="n">1</td><td class="n">4</td></tr>
+            <tr><th scope="row">Začínající podnikatel</th><td class="n">1</td><td class="n">0</td><td class="n">0</td><td class="n">1</td></tr>
+            <tr><th scope="row">Dvě role</th><td class="n">0</td><td class="n">0</td><td class="n">1</td><td class="n">1</td></tr>
+          </tbody>
+          <tfoot><tr><th scope="row">Celkem</th><td class="n">48</td><td class="n">18</td><td class="n">8</td><td class="n">74</td></tr></tfoot>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="majitele" aria-labelledby="h-majitele">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">04</span>Analýza · profil majitelů</p>
+    <h2 id="h-majitele">Starší majitelé malých, dlouho vedených firem</h2>
+    <div class="grid grid--2">
+      <figure class="fig">
+        <h3>Věk majitelů</h3>
+        <ul class="bars">
+          <li><span>40–49 let</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="20" height="1"/></svg><b>20 %</b></li>
+          <li class="is-key"><span>50–59 let</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="44" height="1"/></svg><b>44 %</b></li>
+          <li class="is-key"><span>60–69 let</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="31" height="1"/></svg><b>31 %</b></li>
+          <li class="is-key"><span>70 a více let</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="5" height="1"/></svg><b>5 %</b></li>
+        </ul>
+        <figcaption>Zdroj: vlastní šetření, majitelé (n = 55).</figcaption>
+      </figure>
+      <dl class="kpis kpis--3">
+        <div class="is-key"><dt>80 %</dt><dd>je starších 50 let (44 majitelů), 36 % starších 60 let</dd></div>
+        <div><dt>¾</dt><dd>vede firmu déle než 10 let</dd></div>
+        <div><dt>53 %</dt><dd>plánuje změnu do 5 let (29), z toho 13 do 3 let</dd></div>
+      </dl>
+    </div>
+    <p class="note">Čtvrtina majitelů pracuje sama, více než polovina zaměstnává 2–9 lidí.</p>
+  </div>
+</section>
+
+<section class="slide slide--dark" id="vo1" aria-labelledby="h-vo1">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">04</span>VO1 · připravenost</p>
+    <h2 id="h-vo1"><span class="hl hl--dark">62 % majitelů</span> nemá nástupce ani kupce, nebo neví</h2>
+    <div class="grid grid--2">
+      <figure class="fig">
+        <h3>Máte nástupce nebo kupce?</h3>
+        <ul class="bars">
+          <li><span>Ano, s plánem předání</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="9" height="1"/></svg><b>9 %</b></li>
+          <li><span>Ano, bez plánu</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="29" height="1"/></svg><b>29 %</b></li>
+          <li class="is-key"><span>Ne, ale hledám</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="24" height="1"/></svg><b>24 %</b></li>
+          <li class="is-key"><span>Ne a nehledám</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="13" height="1"/></svg><b>13 %</b></li>
+          <li class="is-key"><span>Nevím</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="25" height="1"/></svg><b>25 %</b></li>
+        </ul>
+        <figcaption>Zdroj: vlastní šetření, majitelé (n = 55). Nástupce má 21 majitelů (38 %), plán předání jen 5.</figcaption>
+      </figure>
+      <figure class="fig">
+        <h3>Jakou cestu pro firmu zvažujete?</h3>
+        <ul class="bars">
+          <li class="is-key"><span>Předání v rodině nebo managementu</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="51" height="1"/></svg><b>51 %</b></li>
+          <li><span>Prodej externímu kupci</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="27" height="1"/></svg><b>27 %</b></li>
+          <li><span>Zatím nevím</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="11" height="1"/></svg><b>11 %</b></li>
+          <li><span>Ukončit podnikání</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="7" height="1"/></svg><b>7 %</b></li>
+          <li><span>Prodej podílu investorovi</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="4" height="1"/></svg><b>4 %</b></li>
+        </ul>
+        <figcaption>Zdroj: vlastní šetření, majitelé (n = 55).</figcaption>
+      </figure>
+    </div>
+    <p class="note">Mezi majiteli staršími 50 let nemá vyřešeného nástupce 27 ze 44 (61 %).</p>
+  </div>
+</section>
+
+<section class="slide" id="vo2" aria-labelledby="h-vo2">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">04</span>VO2 · překážky a pomoc</p>
+    <h2 id="h-vo2">Brání jim hledání nástupce a firma, která stojí na nich</h2>
+    <div class="grid grid--2">
+      <figure class="fig">
+        <h3>Největší překážky</h3>
+        <ul class="bars">
+          <li class="is-key"><span>Najít nástupce nebo kupce</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="56" height="1"/></svg><b>56 %</b></li>
+          <li class="is-key"><span>Firma závisí na mně</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="40" height="1"/></svg><b>40 %</b></li>
+          <li><span>Nejistota (cena, čas, postup)</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="27" height="1"/></svg><b>27 %</b></li>
+          <li><span>Legislativa</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="16" height="1"/></svg><b>16 %</b></li>
+          <li><span>Firma nástupce nepotřebuje</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="7" height="1"/></svg><b>7 %</b></li>
+          <li><span>Jiné</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="5" height="1"/></svg><b>5 %</b></li>
+        </ul>
+        <figcaption>Zdroj: vlastní šetření, majitelé (n = 55), nejvýše 2 odpovědi.</figcaption>
+      </figure>
+      <figure class="fig">
+        <h3>Co by pomohlo</h3>
+        <ul class="bars">
+          <li class="is-key"><span>Příprava firmy na předání</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="45" height="1"/></svg><b>45 %</b></li>
+          <li class="is-key"><span>Najít zájemce</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="42" height="1"/></svg><b>42 %</b></li>
+          <li><span>Zprostředkování</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="35" height="1"/></svg><b>35 %</b></li>
+          <li><span>Více zdrojů a informací</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="22" height="1"/></svg><b>22 %</b></li>
+          <li><span>Ocenění nebo audit firmy</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="20" height="1"/></svg><b>20 %</b></li>
+          <li><span>Jiné</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="4" height="1"/></svg><b>4 %</b></li>
+        </ul>
+        <figcaption>Zdroj: vlastní šetření, majitelé (n = 55), nejvýše 2 odpovědi.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="slide slide--white" id="vo3" aria-labelledby="h-vo3">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">04</span>VO3 · vietnamská verze × ostatní</p>
+    <h2 id="h-vo3">Menší firmy, větší závislost na majiteli</h2>
+    <ul class="legend" aria-hidden="true"><li><i></i>vietnamská verze (n = 40)</li><li><i class="l2"></i>česká a anglická verze (n = 15)</li></ul>
+    <div class="grid grid--2">
+      <figure class="fig">
+        <h3>Velikost a obrat firmy</h3>
+        <ul class="bars bars--pair">
+          <li class="is-key"><span>Mikrofirma (do 9 lidí)</span><div class="pair"><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="92" height="1"/></svg><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="53" height="1"/></svg></div><b>92 / 53 %</b></li>
+          <li><span>Pracuje sám</span><div class="pair"><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="32" height="1"/></svg><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="7" height="1"/></svg></div><b>32 / 7 %</b></li>
+          <li><span>10–49 zaměstnanců</span><div class="pair"><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="8" height="1"/></svg><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="40" height="1"/></svg></div><b>8 / 40 %</b></li>
+          <li><span>Obrat do 2 mil. Kč</span><div class="pair"><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="48" height="1"/></svg><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="20" height="1"/></svg></div><b>48 / 20 %</b></li>
+          <li><span>Obrat 2–10 mil. Kč</span><div class="pair"><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="30" height="1"/></svg><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="53" height="1"/></svg></div><b>30 / 53 %</b></li>
+        </ul>
+        <figcaption>Zdroj: vlastní šetření, majitelé podle jazykové verze (n = 40 a 15).</figcaption>
+      </figure>
+      <figure class="fig">
+        <h3>Překážky</h3>
+        <ul class="bars bars--pair">
+          <li><span>Najít nástupce nebo kupce</span><div class="pair"><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="58" height="1"/></svg><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="53" height="1"/></svg></div><b>58 / 53 %</b></li>
+          <li class="is-key"><span>Firma závisí na mně</span><div class="pair"><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="48" height="1"/></svg><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="20" height="1"/></svg></div><b>48 / 20 %</b></li>
+          <li><span>Nejistota</span><div class="pair"><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="20" height="1"/></svg><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="47" height="1"/></svg></div><b>20 / 47 %</b></li>
+          <li><span>Legislativa</span><div class="pair"><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="20" height="1"/></svg><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="7" height="1"/></svg></div><b>20 / 7 %</b></li>
+        </ul>
+        <figcaption>Zdroj: vlastní šetření, majitelé podle jazykové verze, nejvýše 2 odpovědi. Malá skupina CZ + EN (n = 15) – rozdíly berte jako orientační.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="slide" id="vo4" aria-labelledby="h-vo4">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">04</span>VO4 · druhá strana trhu</p>
+    <h2 id="h-vo4">Nástupci chtějí podporu i po převzetí</h2>
+    <p class="lead">13 nástupců, z toho 8 ve věku 18–29 let. <strong>11 plánuje převzít rodinnou firmu</strong>, polovina už o převzetí jedná.</p>
+    <div class="grid grid--2">
+      <figure class="fig">
+        <h3>Překážky nástupců a investorů</h3>
+        <ul class="bars">
+          <li class="is-key"><span>Financování</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="53" height="1"/></svg><b>53 %</b></li>
+          <li class="is-key"><span>Málo zkušeností</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="47" height="1"/></svg><b>47 %</b></li>
+          <li><span>Nejistota</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="29" height="1"/></svg><b>29 %</b></li>
+          <li><span>Najít vhodnou firmu</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="24" height="1"/></svg><b>24 %</b></li>
+          <li><span>Legislativa</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="6" height="1"/></svg><b>6 %</b></li>
+        </ul>
+        <figcaption>Zdroj: vlastní šetření, nástupci a investoři (n = 17), nejvýše 2 odpovědi.</figcaption>
+      </figure>
+      <figure class="fig">
+        <h3>Co by pomohlo nástupcům</h3>
+        <ul class="bars">
+          <li class="is-key"><span>Podpora po převzetí</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="69" height="1"/></svg><b>69 %</b></li>
+          <li><span>Zprostředkování</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="46" height="1"/></svg><b>46 %</b></li>
+          <li><span>Financování</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="38" height="1"/></svg><b>38 %</b></li>
+          <li><span>Ocenění firmy</span><svg viewBox="0 0 100 1" preserveAspectRatio="none" aria-hidden="true"><rect width="31" height="1"/></svg><b>31 %</b></li>
+        </ul>
+        <figcaption>Zdroj: vlastní šetření, nástupci (n = 13), nejvýše 2 odpovědi.</figcaption>
+      </figure>
+    </div>
+    <p class="note">Investoři (n = 4, jen pro ilustraci): všichni uvádějí jako překážku najít firmu a jako pomoc ocenění; polovina chce prověřené firmy; dva chtějí celou firmu, dva podíl; rozpočet 1–5 mil. Kč (2), 5–25 mil. Kč (1), neuvedeno (1).</p>
+  </div>
+</section>
+
+<section class="slide slide--white" id="hlasy" aria-labelledby="h-hlasy">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">04</span>Otevřené odpovědi · interpretace</p>
+    <h2 id="h-hlasy">Za čísly je jazyk, důvěra a děti, které nechtějí převzít</h2>
+    <dl class="kpis">
+      <div><dt>4</dt><dd>zdůrazňují důležitost tématu</dd></div>
+      <div><dt>3</dt><dd>zmiňují jazykovou bariéru</dd></div>
+      <div><dt>3</dt><dd>děti nemají o převzetí zájem</dd></div>
+      <div><dt>2</dt><dd>důvěra a doporučení</dd></div>
+    </dl>
+    <blockquote class="quote" lang="vi">
+      <p>„Rào cản ngôn ngữ và thiếu tin tưởng vào người ngoài.“</p>
+      <footer lang="cs">Jazyková bariéra a nedůvěra k lidem zvenčí. – majitel firmy, vietnamská verze (13 otevřených odpovědí)</footer>
+    </blockquote>
+    <p class="note">Interpretace: data ukazují obraz typický pro generační obměnu – starší majitelé malých firem většinou nemají vyřešeného nástupce, preferují předání v rodině, ale řada z nich zatím neví, jakou cestu zvolí.</p>
+  </div>
+</section>
+
+<!-- ===================== 5 Možná řešení ===================== -->
+<section class="slide" id="reseni" aria-labelledby="h-reseni">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">05</span>Možná řešení</p>
+    <h2 id="h-reseni">Čtyři varianty první služby</h2>
+    <div class="grid grid--4">
+      <article class="card">
+        <span class="tag tag--soft">V1</span>
+        <h3>Zprostředkování za odměnu z úspěchu</h3>
+        <ul class="pm pm--plus"><li>odpovídá potřebě najít zájemce</li><li>majitel platí až při úspěchu</li></ul>
+        <ul class="pm pm--minus"><li>dlouhý cyklus</li><li>firmy nejsou připravené</li><li>možná regulace</li></ul>
+      </article>
+      <article class="card card--key">
+        <span class="tag">V2</span>
+        <h3>„Připraveno k&nbsp;předání“</h3>
+        <p>Diagnostika a plán předání za pevnou cenu, pak hledání nástupce.</p>
+        <ul class="pm pm--plus"><li>řeší hlavní potřebu</li><li>okamžitý příjem</li><li>buduje důvěru</li></ul>
+        <ul class="pm pm--minus"><li>placené poradce majitelé využívají málo</li><li>ochotu platit je třeba ověřit</li></ul>
+      </article>
+      <article class="card card--key">
+        <span class="tag">V3</span>
+        <h3>Komunitní služba ve vietnamštině</h3>
+        <p>Přes účetní kanceláře a spolky.</p>
+        <ul class="pm pm--plus"><li>jazyk a důvěra</li><li>malá konkurence</li><li>přístup autora</li></ul>
+        <ul class="pm pm--minus"><li>menší firmy</li><li>nižší ochota platit</li><li>závislost na partnerech</li></ul>
+      </article>
+      <article class="card">
+        <span class="tag tag--soft">V4</span>
+        <h3>Online tržiště</h3>
+        <ul class="pm pm--plus"><li>škálovatelné</li><li>nízké náklady</li></ul>
+        <ul class="pm pm--minus"><li>nízká důvěra a konverze</li><li>konkurence portálů</li><li>firmu nepřipraví</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="slide slide--white" id="dopady" aria-labelledby="h-dopady">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">05</span>Dopady na aktéry</p>
+    <h2 id="h-dopady">Komu která varianta pomůže</h2>
+    <div class="tbl-wrap">
+      <table class="tbl">
+        <thead><tr><th scope="col">Aktér</th><th scope="col">V1 zprostředkování</th><th scope="col" class="col-key">V2 Připraveno k předání</th><th scope="col" class="col-key">V3 komunita VN</th><th scope="col">V4 tržiště</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Majitelé</th><td>střední</td><td class="col-key hi">vysoký</td><td class="col-key hi">vysoký (VN)</td><td class="lo">nízký</td></tr>
+          <tr><th scope="row">Nástupci a kupci</th><td>střední</td><td class="col-key hi">vysoký</td><td class="col-key">střední</td><td>střední</td></tr>
+          <tr><th scope="row">Investoři</th><td>střední</td><td class="col-key">střední</td><td class="col-key lo">nízký</td><td class="hi">vysoký</td></tr>
+          <tr><th scope="row">Vietnamská komunita</th><td class="lo">nízký</td><td class="col-key">střední</td><td class="col-key hi">vysoký</td><td class="lo">nízký</td></tr>
+          <tr><th scope="row">Legacy Enterprises</th><td>vyšší riziko</td><td class="col-key">rychlý příjem, reference</td><td class="col-key">odlišení</td><td>vysoké náklady na uživatele</td></tr>
+          <tr><th scope="row">Účetní kanceláře</th><td>konkurence</td><td class="col-key">partner (doporučení)</td><td class="col-key">klíčový partner</td><td class="lo">nízký</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Zdroj: vlastní zpracování na základě dat a literatury.</p>
+  </div>
+</section>
+
+<!-- ===================== 6 Rozhodnutí a doporučení ===================== -->
+<section class="slide slide--dark" id="doporuceni" aria-labelledby="h-doporuceni">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">06</span>Rozhodnutí a doporučení</p>
+    <h2 id="h-doporuceni">Nejdřív firmu připravit, potom hledat nástupce</h2>
+    <p class="lead">Doporučená kombinace <strong>V2 + V3</strong>: začít službou „Připraveno k&nbsp;předání“ v češtině i vietnamštině a klienty získávat přes účetní kanceláře a komunitní spolky, kterým majitelé důvěřují. Zprostředkování (V1) přijde až jako navazující krok, tržiště (V4) po vyhodnocení pilotu.</p>
+    <ol class="plan">
+      <li><time>12/2026–1/2027</time><b>Více dat</b><p>stejný dotazník, nejméně 100 odpovědí</p></li>
+      <li><time>2/2027</time><b>Diagnostika a ceník</b><p>obsah služby a pevná cena</p></li>
+      <li><time>2–4/2027</time><b>Partnerství</b><p>3–5 účetních kanceláří a spolků</p></li>
+      <li><time>4–9/2027</time><b>Pilot</b><p>10–15 diagnostik</p></li>
+      <li><time>10/2027</time><b>Vyhodnocení</b><p>konverze; rozhodnutí o V1 a V4</p></li>
+    </ol>
+    <p class="note">Plán je návrh k ověření, ne výsledek. Cílové hodnoty jsou předpoklady.</p>
+  </div>
+</section>
+
+<section class="slide" id="kroky" aria-labelledby="h-kroky">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">06</span>Doporučení · odpověď na VO5</p>
+    <h2 id="h-kroky">Šest kroků pro Legacy Enterprises</h2>
+    <ol class="recs">
+      <li>Spustit další sběr dat stejným dotazníkem ve všech 3 jazycích na větším vzorku.</li>
+      <li>Doplnit dotazník o otázky na ochotu platit, preferovanou formu odměny (pevná cena, odměna z úspěchu) a důvěru.</li>
+      <li>Začít službou „Připraveno k&nbsp;předání“ (diagnostika a plán předání za pevnou cenu) v češtině i vietnamštině.</li>
+      <li>Získávat klienty přes účetní kanceláře a komunitní spolky, kterým majitelé důvěřují.</li>
+      <li>Zprostředkování prodeje a online tržiště zavést až po vyhodnocení pilotu v roce 2027.</li>
+      <li>Před spuštěním zprostředkování prověřit regulaci a potřebná oprávnění.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===================== 7 Reflexe ===================== -->
+<section class="slide slide--white" id="reflexe" aria-labelledby="h-reflexe">
+  <div class="slide__in">
+    <p class="eyebrow"><span class="num">07</span>Reflexe</p>
+    <h2 id="h-reflexe">Co data říkají – a co neříkají</h2>
+    <div class="grid grid--3">
+      <article class="card">
+        <h3>Výsledky a předpoklady</h3>
+        <p>Výsledky odpovídají předpokladům autora, ale na tomto vzorku je nelze potvrdit ani vyvrátit. Ochota platit a forma odměny nebyly zjišťovány – to je hlavní otevřená otázka.</p>
+      </article>
+      <article class="card">
+        <h3>Co jsem se naučil</h3>
+        <p>Navrhnout dotazník s větvením podle role ve třech jazycích a hlídat konzistenci dat mezi verzemi.</p>
+      </article>
+      <article class="card">
+        <h3>Co bych udělal jinak</h3>
+        <p>Zeptat se na ochotu platit a formu odměny, doplnit kvalitativní rozhovory s majiteli a účetními a porovnat výsledky s dalšími daty.</p>
+      </article>
+    </div>
+    <p class="note"><strong>Zobecnění:</strong> výsledky nelze zobecnit na populaci majitelů MSP v Česku ani na vietnamskou komunitu. Důvodem je charakter dat, malý a záměrně složený vzorek (většina z vietnamské komunity) i povaha případové studie, jejíž síla je v porozumění případu, ne ve statistickém zobecnění (Yin, 2018; Hendl, 2016).</p>
+  </div>
+</section>
+
+<!-- ===================== Pro majitele firem ===================== -->
+<section class="slide slide--dark" id="pro-majitele" aria-labelledby="h-pro-majitele">
+  <div class="slide__in">
+    <p class="eyebrow">Co z toho plyne pro majitele firem</p>
+    <h2 id="h-pro-majitele">Předání začíná dlouho před podpisem</h2>
+    <div class="grid grid--3">
+      <article class="card"><h3>Kdo firmu převezme?</h3><p>Ve vzorku má jasného nástupce s plánem jen 5 z 55 majitelů. „Ano, bez plánu“ je nejčastější odpověď.</p></article>
+      <article class="card"><h3>Co když vypadnete?</h3><p>40 % majitelů říká, že firma závisí na nich. Právě to předání brzdí nejvíc hned po hledání nástupce.</p></article>
+      <article class="card"><h3>S kým to probrat?</h3><p>Rozhovor je důvěrný a v češtině nebo ve vietnamštině. Pilot služby „Připraveno k&nbsp;předání“ připravujeme na rok 2027.</p></article>
+    </div>
+    <div class="actions">
+      <a class="btn btn--light" href="index.html#kontakt">Domluvit rozhovor</a>
+      <a class="link link--light" href="index.html">Zpět na úvod</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Zdroje ===================== -->
+<section class="slide" id="zdroje" aria-labelledby="h-zdroje">
+  <div class="slide__in">
+    <p class="eyebrow">Zdroje a metodická poznámka</p>
+    <h2 id="h-zdroje">Citované prameny</h2>
+    <ul class="refs">
+      <li>Anthropic. (2026). <i>Claude</i> [Velký jazykový model]. <a href="https://claude.ai">https://claude.ai</a></li>
+      <li>Asociace malých a středních podniků a živnostníků ČR. (2018). <i>Předávání rodinných firem zadrhává.</i> <a href="https://www.amsp.cz/aktuality-a-multimedia/predavani-rodinnych-firem-zadrhava">amsp.cz</a></li>
+      <li>Battisti, M., &amp; Williamson, A. J. (2015). The role of intermediaries in the small business transfer process. <i>Small Enterprise Research, 22</i>(1), 32–48. <a href="https://doi.org/10.1080/13215906.2015.1022129">doi.org/10.1080/13215906.2015.1022129</a></li>
+      <li>Český statistický úřad. (2018, 9. května). <i>Čeští podnikatelé stárnou.</i> <a href="https://csu.gov.cz/produkty/cesti-podnikatele-starnou">csu.gov.cz</a></li>
+      <li>Dun &amp; Bradstreet. (2026, 11. února). <i>Cizí státní příslušníci tvoří desetinu živnostníků.</i> <a href="https://www.dnb.com/cs-cz/blog/cizi-statni-prislusnici-tvori-desetinu-zivnostniku.html">dnb.com</a></li>
+      <li>Evropská komise. (n.d.). <i>Business transfers.</i> <a href="https://single-market-economy.ec.europa.eu/smes/continuity-and-exit/business-transfers_en">single-market-economy.ec.europa.eu</a></li>
+      <li>Evropský hospodářský a sociální výbor. (2022, 5. října). <i>Ageing Europe needs more successful business transfers.</i> <a href="https://www.eesc.europa.eu/en/news-media/eesc-info/112022/articles/102465">eesc.europa.eu</a></li>
+      <li>EY. (2026, 3. července). <i>Kontinuita místo exitu: přístup českých podnikatelů k nástupnictví.</i> <a href="https://www.ey.com/cs_cz/podnikatel-roku/poznatky-ey-entrepreneurship-barometer-2026-pro-cesko">ey.com</a></li>
+      <li>Google. (2026). <i>Gemini</i> [Velký jazykový model]. <a href="https://gemini.google.com">https://gemini.google.com</a></li>
+      <li>Hendl, J. (2016). <i>Kvalitativní výzkum: Základní teorie, metody a aplikace</i> (4. vyd.). Portál.</li>
+      <li>Hendl, J., &amp; Remr, J. (2017). <i>Metody výzkumu a evaluace.</i> Portál.</li>
+      <li>Hlaváček, J. (n.d.). <i>Praktická případová studie: Metodologie tvorby případových studií</i> [Prezentace k předmětu]. Panevropská univerzita.</li>
+      <li>Hoffmann, A., Kanbach, D. K., &amp; Stubner, S. (2024). Entrepreneurship through acquisition: A scoping review. <i>Management Review Quarterly, 74</i>(4), 1981–2012. <a href="https://doi.org/10.1007/s11301-023-00352-6">doi.org/10.1007/s11301-023-00352-6</a></li>
+      <li>Kloosterman, R., &amp; Rath, J. (2001). Immigrant entrepreneurs in advanced economies: Mixed embeddedness further explored. <i>Journal of Ethnic and Migration Studies, 27</i>(2), 189–201. <a href="https://doi.org/10.1080/13691830123940">doi.org/10.1080/13691830123940</a></li>
+      <li>Knor, T., &amp; Freidingerová, T. (2025). Mutual support, role models and trust: The role of ethnic associations in building the capacity of second-generation Vietnamese. <i>Czech Sociological Review, 61</i>(1), 43–63. <a href="https://doi.org/10.13060/csr.2024.025">doi.org/10.13060/csr.2024.025</a></li>
+      <li>Kurzy.cz. (2026, 9. března). <i>Generační zlom v české ekonomice: Třetina firem změní majitele nebo zanikne.</i> <a href="https://zpravy.kurzy.cz/852608-generacni-zlom-v-ceske-ekonomice-tretina-firem-zmeni-majitele-nebo-zanikne/">kurzy.cz</a></li>
+      <li>Mareš, J. (2015). Tvorba případových studií pro výzkumné účely. <i>Pedagogika, 65</i>(2), 113–142.</li>
+      <li>Mikoláš, Z., Folvarčná, A., &amp; Fialová, V. (2019). <i>Rodinné podnikání</i> [Studijní opora]. Panevropská univerzita.</li>
+      <li>Ministerstvo financí ČR. (2026, 19. června). <i>Ministerstvo financí podepsalo memorandum o spolupráci s vietnamskou komunitou</i> [Tisková zpráva]. <a href="https://www.dauc.cz/aktuality/2001/ministerstvo-financi-podepsalo-memorandum-o-spolupraci-s-vietnamskou-komunitou-cilem-je-posilit-informovanost-podnikatelu-i-pripravu-na-eet-2-0">dauc.cz</a></li>
+      <li>Ministerstvo vnitra ČR. (2026). <i>Čtvrtletní zpráva o migraci za IV. čtvrtletí 2025.</i> <a href="https://mv.gov.cz/migrace/ctvrtletni-zprava-o-migraci-za-iv-ctvrtleti-2025">mv.gov.cz</a></li>
+      <li>Nguyen-Quoc, A., Nguyen Van, D., &amp; Nguyen, N. N. A. (2023). Entrepreneurship, family and migration: A systematic literature review on Vietnamese migrant entrepreneurship. <i>Journal of Enterprising Communities, 17</i>(1), 125–157. <a href="https://doi.org/10.1108/JEC-03-2020-0042">doi.org/10.1108/JEC-03-2020-0042</a></li>
+      <li>OECD. (2019). Business transfer as an engine for SME growth. In <i>Strengthening SMEs and entrepreneurship for productivity and inclusive growth</i> (s. 99–105). OECD Publishing. <a href="https://doi.org/10.1787/a84936f7-en">doi.org/10.1787/a84936f7-en</a></li>
+      <li>Servus, S., Elischer, D., &amp; Horáček, T. (2018). <i>Aktuální otázky nástupnictví při rodinném podnikání.</i> Wolters Kluwer ČR.</li>
+      <li>Yin, R. K. (2018). <i>Case study research and applications: Design and methods</i> (6. vyd.). SAGE.</li>
+    </ul>
+    <p class="note"><strong>Využití umělé inteligence:</strong> při přípravě studie autor využil nástroje Claude (Anthropic, 2026) a Gemini (Google, 2026) k vyhledání a ověření veřejných zdrojů, návrhu struktury textu a grafickému zpracování. Výstupy, interpretace dat a výpočty autor ověřil vůči originálním zdrojům; za správnost, logiku a obhajobu odpovídá autor. Primární data: vlastní dotazník (Google Forms, CZ/EN/VN, 19. 11.–9. 12. 2026, n = 74).</p>
+  </div>
+</section>
+
 </main>
 <footer class="foot">
   <img src="img/legent-noc.svg" alt="Legent – Legacy Enterprises" width="144" height="24">
-  <p>Legacy Enterprises s.r.o. · Praha · IČO 30341884</p>
+  <p>Legacy Enterprises s.r.o. · IČO 30341884<br>Praktická případová studie · Panevropská univerzita, Fakulta podnikání a práva · AR 2026/2027 · autor Nguyen Thuc Tuan · vyučující Ing. Jakub Hlaváček</p>
   <nav aria-label="Odkazy v patičce">
     <a href="index.html">Úvod</a>
     <a href="../eticky-kodex.html">Etický kodex</a>
     <a href="../ochrana-osobnich-udaju.html">Ochrana osobních údajů</a>
   </nav>
 </footer>
+<script src="studie.js" defer></script>
 </body>
 </html>

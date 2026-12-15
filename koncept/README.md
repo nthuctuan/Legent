@@ -13,7 +13,7 @@ Stav k 14. 12. 2026: **kolo 7** (historie kol: `ROADMAP.md` na Google Drive #F29
 | `index.html` | obsah všech kapitol; prázdné **kotvy `[data-a]`** určují, kudy jede šipka |
 | `koncept.css` | vzhled; barvy jen v `--c-*`, rozměry v tokenech na začátku `:root` |
 | `koncept.js` | šipka („had“) – dráhy, připnutí, scéna GEN, hodiny; ladění v objektu `SETTINGS` |
-| `pripadova-studie.html` | „Připravujeme“ – obsah dodá majitel |
+| `pripadova-studie.html`, `studie.css`, `studie.js` | případová studie (výzkum Legacy podle PPS): kapitoly 1–7, grafy HTML/SVG, **prezentační režim** (P nebo `?prezentace`, ← →, F, Esc); každá `section.slide` = snímek. ToDo: verze spíš pro klienty (viz `CLAUDE.md`) |
 | `venture-studio.html` | „Připravujeme“ – **důležité ToDo** (otázka 19) |
 | `fonts/`, `img/` | self-hosted Manrope + Inter, logo a favicon z identity |
 
