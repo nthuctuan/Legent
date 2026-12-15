@@ -5,3 +5,4 @@ test-results/
 legent-agents/data/
 tools/brand/.cache/
 __pycache__/
+_site/

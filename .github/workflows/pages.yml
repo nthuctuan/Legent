@@ -2,6 +2,7 @@
 # Jednorázově na GitHubu: Settings → Pages → Source: „GitHub Actions“ a Custom domain: legent.cz
 # (u Actions se doména bere z nastavení, soubor CNAME v repozitáři je jen pro jistotu / jiný hosting).
 # Veřejně se publikují jen soubory webu – interní dokumenty, značka, agenti a nástroje ne.
+# Sestavení: tools/pages.mjs (lokálně: npm run pages → _site/, kontrola: node tests/pages.mjs).
 name: Deploy GitHub Pages
 
 on:
@@ -31,18 +32,11 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Připravit veřejné soubory (bez interních dokumentů, nástrojů a testů)
-        run: |
-          mkdir _site
-          rsync -a \
-            --exclude '.git*' --exclude '.claude' --exclude 'node_modules' --exclude 'tools' --exclude 'tests' \
-            --exclude 'test-results' --exclude 'docs' --exclude 'legent-agents' --exclude 'brand' --exclude 'partials' \
-            --exclude 'package*.json' --exclude '.htmlvalidate*' --exclude 'site.config.json' --exclude '*.md' \
-            --exclude '_site' ./ _site/
-      - name: Dočasně bez indexace
-        if: env.INDEX != 'true'
-        run: |
-          printf 'User-agent: *\nDisallow: /\n' | tee _site/robots.txt _site/legent/robots.txt
+      # Hlavní web = NOVÁ identita (koncept/ → kořen), původní web → /puvodni/ (odkaz „Původní web“ v patičce).
+      # Skript na konci ověří, že na hlavní adrese je nová identita – jinak nasazení selže (CLAUDE.md, 15. 12. 2026).
+      # Indexaci řídí proměnná INDEX výše (robots.txt: Disallow: /, dokud není 'true').
+      - name: Sestavit veřejný web (nová identita na hlavní adrese)
+        run: node tools/pages.mjs _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

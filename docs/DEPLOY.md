@@ -18,7 +18,7 @@ ani build při nasazení — stačí nahrát soubory. Níže jsou tři doporuče
 
 ## 1. Varianta A — GitHub Pages (nasazeno pro legent.cz)
 
-Celý web z kořene repozitáře: kořen = Legacy Enterprises, `/koncept/` = nový web, `/legent/` = Legent AI.
+Sestavení `tools/pages.mjs`: **kořen = nový web v nové identitě** (`koncept/`), `/puvodni/` = původní web ve staré identitě (vč. Legent AI v `/puvodni/legent/`). Skript selže, když by na hlavní adrese nebyla nová identita.
 
 1. **Jednorázově na GitHubu:** repozitář `Legent` → **Settings → Pages → Build and deployment →
    Source: GitHub Actions**.

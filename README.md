@@ -23,15 +23,16 @@
 | Firemní údaje (IČO, e-mail, domény) | [`site.config.json`](site.config.json) |
 | Nástroje (build, testy, generátory loga, PDF, obrázků) | [`tools/`](tools/), [`tests/`](tests/) |
 
-Proč je tolik souborů `*.html` v kořeni: kořen repozitáře je zároveň kořen webu (adresy jako
-`legent.cz/kontakt.html`). Interní složky (`docs/`, `brand/`, `tools/`, `legent-agents/` …) se na web
-**nepublikují** – viz [`.github/workflows/pages.yml`](.github/workflows/pages.yml).
+Soubory `*.html` v kořeni repozitáře jsou **původní web** (stará identita). Na legent.cz se nasazuje přes
+[`tools/pages.mjs`](tools/pages.mjs): **hlavní web = nová identita** z `koncept/` (kořen domény), původní web je
+archiv v `/puvodni/` (odkaz „Původní web“ v patičce). Interní složky (`docs/`, `brand/`, `tools/`, `legent-agents/` …)
+se na web **nepublikují**. Náhled nasazené podoby: `npm run pages` → `_site/`, kontrola `node tests/pages.mjs`.
 
 ## Domény
 
 | Doména | Co na ní běží |
 |--------|---------------|
-| **legent.cz** | GitHub Pages z tohoto repozitáře: kořen = web Legacy Enterprises, `/koncept/` = nový web, `/legent/` = Legent AI. Zatím **bez indexace** ve vyhledávačích, dokud majitel nerozhodne, který web na doméně poběží (otázka 3). |
+| **legent.cz** | GitHub Pages z tohoto repozitáře: **kořen = nový web v nové identitě** (`koncept/`), `/puvodni/` = původní web ve staré identitě (vč. `/puvodni/legent/` = Legent AI). Zatím **bez indexace** ve vyhledávačích, dokud majitel nerozhodne, který web na doméně poběží (otázka 3). |
 | **legacyenterprises.cz** | zatím nenasazeno (postup v [`docs/DEPLOY.md`](docs/DEPLOY.md)) |
 
 ## Úpravy obsahu

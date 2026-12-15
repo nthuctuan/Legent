@@ -1,6 +1,9 @@
 # Koncept nového úvodního webu (`koncept/`)
 
 Jednostránkový web Legacy Enterprises podle schváleného loga 120 (LEGENT ze šipek a proužků).
+**Na legent.cz je tento web hlavní** (nasazení `tools/pages.mjs`: `koncept/` → kořen, původní web → `/puvodni/`,
+odkaz „Původní web“ v patičce; odkazy `../` se při nasazení přepíší na `puvodni/`). Kontrola: `node tests/pages.mjs`.
+
 Je to **koncept k prezentaci cílové skupině**: `noindex`, nepoužívá partials, starý web v kořeni
 zůstává beze změny, dokud majitel nerozhodne (otázka 18 v `OPEN-QUESTIONS.md` na Google Drive, složka Claude session).
 

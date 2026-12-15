@@ -70,7 +70,13 @@ Bývalý spoluzakladatel (dřívější CTO) v projektu není a nesmí se nikde 
 
 - **Domény (14. 12. 2026):** majitel má jen **legacyenterprises.cz** a **legent.cz** – žádné legent.ai
   (všechny odkazy přepsány na legent.cz). Zda legent.cz patří webu Legent AI, nebo mateřské značce, je otevřené (otázky 3 a 16), do rozhodnutí zůstává u Legent AI.
-  **legent.cz = GitHub Pages** z repozitáře Legent (`.github/workflows/pages.yml`, `CNAME`; publikuje jen veřejné soubory, zatím `INDEX: 'false'` = bez indexace).
+  **legent.cz = GitHub Pages** z repozitáře Legent (`.github/workflows/pages.yml` → `tools/pages.mjs`, `CNAME`; publikuje jen veřejné soubory, zatím `INDEX: 'false'` = bez indexace).
+  **⚠ ZÁVAZNÉ (majitel 15. 12. 2026, nesrovnalost se nesmí opakovat): hlavní web = NOVÁ identita.** Na hlavní adrese domény
+  musí být vždy web v nové identitě (šipka, logo LEGENT 120, Manrope + Inter) – dnes `koncept/`, který `tools/pages.mjs` nasadí
+  do kořene. Původní web (stará modrá se zlatou, staré služby, vč. `/legent/`) zůstává jen jako archiv v `/puvodni/`, odkazovaný
+  minimalistickým odkazem „Původní web“ v patičce nového webu. Nové stránky, služby a texty dělat **v nové identitě**; starý web
+  nerozšiřovat a neodkazovat z něj jako z hlavního. Pojistky: `tools/pages.mjs` (nasazení selže, když kořen není nová identita)
+  a `tests/pages.mjs` v `npm test`. (Chyba 14.–15. 12.: Pages publikovaly kořen repozitáře = starou identitu.)
   Žádná e-mailová schránka zatím neexistuje; weby uvádějí contact@legacyenterprises.cz (otázka 2).
 
 ## Konvence
