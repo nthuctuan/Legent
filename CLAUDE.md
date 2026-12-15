@@ -1,7 +1,7 @@
 # Paměť projektu (pro Claude Code a další přispěvatele)
 
 Repozitář (GitHub `nthuctuan/Legent`, dříve `nthuctuan/BP`) obsahuje dva statické weby a sadu AI agentů.
-**Navázání v novém sessionu: začněte v `PREDANI.md` na Google Drive** (kde co je, náhledy, další kroky).
+**Navázání v novém sessionu: nejdřív majiteli připomeňte `PRISTI-SESSION-NAPRED.md` na Google Drive** (schválené úkoly: CTA/konverze leadů, texty, studie pro klienty, proslov, převod starého webu, ToDo a priority), pak `PREDANI.md`.
 
 **Interní dokumenty jsou od 14. 12. 2026 na Google Drive** ve složce [Claude session](https://drive.google.com/drive/folders/1hOwTt2wVVrL1HNG_L740DkmvZpEU2rzO)
 (id `1hOwTt2wVVrL1HNG_L740DkmvZpEU2rzO`): `PREDANI.md` (předání), `OPEN-QUESTIONS.md` (otázky a **PRIORITA –
